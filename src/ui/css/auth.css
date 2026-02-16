@@ -1,0 +1,23 @@
+.auth-window {
+    background-color: rgba(0, 0, 0, .3);
+    backdrop-filter: blur(3px);
+    padding: 40px;
+    width: 350px;
+    max-width: 95%;
+    border-radius: 10px;
+}
+
+.with-bg {
+    background-image: url("../../domain/media/bg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
